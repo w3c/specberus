@@ -358,7 +358,7 @@ export const messages = {
     'echidna.todays-date.date-not-detected':
         'Could not find a publication date in the document.',
     'echidna.deliverer-change.deliverer-changed':
-        'The list of groups producing this document has changed since the previous version',
+        'The list of groups producing this document has changed since the previous version. If this change is intentional, send a manual publication request to webreq@w3.org. See https://www.w3.org/guide/transitions/#pubreq',
     // Metadata:
     'metadata.deliverers': false,
     'metadata.dl.latest-not-found':
